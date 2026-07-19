@@ -1,7 +1,7 @@
 # DPI_Project
 A decentralized Peer-to-Peer-Chat, which runs over the TOR-Network. Every participant operates their own hidden service (.onion) and a local webserver, which serves the graphical interface for the chat application.
 
-## Running with Docker (Recommended)
+## Running with Docker 
 
 The easiest way to run the application is using Docker. We provide scripts to start the chat client with all dependencies configured.
 
