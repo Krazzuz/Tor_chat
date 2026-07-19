@@ -1,0 +1,16 @@
+tor_data/
+docker/data*/
+
+server
+server.exe
+
+
+.DS_Store
+
+.vscode/
+.idea/
+
+.venv
+plan.md
+
+*.log

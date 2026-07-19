@@ -1,0 +1,4 @@
+# Ensure Unix line endings for shell scripts and configuration files
+*.sh text eol=lf
+torrc text eol=lf
+Makefile text eol=lf

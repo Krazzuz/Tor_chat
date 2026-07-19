@@ -1,0 +1,30 @@
+services:
+  client1:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    ports:
+      - "127.0.0.1:8080:8080"
+    environment:
+      - MOCK_TOR=1
+      - MOCK_ONION=client1
+    volumes:
+      - tor_data_1:/app/tor_data
+      - ./data1:/data
+
+  client2:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    ports:
+      - "127.0.0.1:8081:8080"
+    environment:
+      - MOCK_TOR=1
+      - MOCK_ONION=client2
+    volumes:
+      - tor_data_2:/app/tor_data
+      - ./data2:/data
+
+volumes:
+  tor_data_1:
+  tor_data_2:

@@ -1,0 +1,7 @@
+server
+server.exe
+tor_data/
+.*
+data/
+data1/
+data2/

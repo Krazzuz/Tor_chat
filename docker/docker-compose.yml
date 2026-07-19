@@ -1,0 +1,13 @@
+services:
+  client:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    ports:
+      - "127.0.0.1:8080:8080"
+    volumes:
+      - tor_data:/app/tor_data
+      - ./data:/data
+
+volumes:
+  tor_data:   # Tor private key — persists the .onion address across restarts

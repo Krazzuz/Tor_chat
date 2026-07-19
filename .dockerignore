@@ -1,0 +1,7 @@
+venv
+build
+.*
+docker/data
+docker/data1
+docker/data2
+docker/tor_data

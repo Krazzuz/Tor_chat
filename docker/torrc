@@ -1,0 +1,7 @@
+SocksPort 9050
+ControlPort 127.0.0.1:9051
+
+HiddenServiceDir /app/tor_data/hidden_service
+HiddenServicePort 9001 127.0.0.1:9001
+
+Log notice stdout
